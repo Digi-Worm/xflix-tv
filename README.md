@@ -98,6 +98,14 @@ PowerShell prints a misleading `Exit code: 1` even on success. Trust the
 
 ## Automatic updates
 
+> **Build 29 migration (2026-12-17):** build 29 is the final release on this
+> channel and the first on the new **digi-x-tv** channel. Build 28 was
+> debug-signed with a different key, so Android cannot install build 29 over
+> it: uninstall the old Digi X TV once and install
+> `release/DigiX-TV-v2.3.0-b29.apk`. From build 29 onward the app reads
+> `digi-x-tv/main/version.json`; this repo and its `update.json` are kept only
+> to deliver that one bridge update to existing build 28 devices.
+
 The app reads `update.json` from the repo once per day on launch (via the GitHub
 contents API — `raw.githubusercontent.com` caches for minutes and ignores
 query-string cache busting) and compares `versionCode` with the version actually
