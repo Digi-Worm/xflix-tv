@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "2.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/Digi-Worm/xflix-tv/main/release/DigiX-TV-v2.3.0-b29.apk",
-  "notes": "Audio selection, speed-aware Auto quality, fewer stream switches, date-sorted Recently Added dashboard. Build 29 uses a new signing key: uninstall the old Digi X TV once, then install this APK. Future updates come from the digi-x-tv channel.",
-  "publishedAt": "2026-12-17T18:20:00Z"
+  "versionCode": 30,
+  "versionName": "2.3.1",
+  "apkUrl": "https://raw.githubusercontent.com/Digi-Worm/xflix-tv/main/release/DigiX-TV-v2.3.1-b30.apk",
+  "notes": "Cast fixes + audio/speed/dashboard fixes. Existing devices already on build 29 get this automatically inside the app from the digi-x-tv channel. Build 28 and older were debug-signed with a different key: uninstall the old app once, install this APK, then future updates are automatic.",
+  "publishedAt": "2026-12-18T06:40:00Z"
 }
