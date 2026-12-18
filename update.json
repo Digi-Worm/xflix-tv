@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "2.4.1",
-  "apkUrl": "https://raw.githubusercontent.com/Digi-Worm/xflix-tv/main/release/DigiX-TV-v2.4.1-b33.apk",
-  "notes": "Cast fixes: background TV app no longer plays audio/timer without video; auto Chromecast fallback; phone-served casting to TVs without the app. Devices on build 29+ get this inside the app from digi-x-tv. Build 28 and older need one uninstall first.",
-  "publishedAt": "2026-12-18T08:05:00Z"
+  "versionCode": 34,
+  "versionName": "2.4.2",
+  "apkUrl": "https://raw.githubusercontent.com/Digi-Worm/xflix-tv/main/release/DigiX-TV-v2.4.2-b34.apk",
+  "notes": "Cast fix: 45s Chromecast wait for slow phone-served starts; black-intro guidance; background-cast gate; phone-served casting to TVs without the app. Build 29+ updates inside the app from digi-x-tv; build 28 and older need one uninstall first.",
+  "publishedAt": "2026-12-18T08:40:00Z"
 }
